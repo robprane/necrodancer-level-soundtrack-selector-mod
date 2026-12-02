@@ -1,0 +1,7 @@
+# Editor / IDE
+*.code-workspace
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

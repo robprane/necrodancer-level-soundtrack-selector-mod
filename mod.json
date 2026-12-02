@@ -1,0 +1,20 @@
+{
+	"namespace": "LevelSoundtrack",
+	"displayName": "Level Soundtrack Selector",
+	"version": "1.0.0",
+	"synchronyVersion": "3.0.4",
+	"description": "Allows choosing a custom soundtrack artist for each level (including Zone 3 Cold/Hot), boss, and the lobby, with a curated default playlist.",
+	"author": "robprane",
+	"dependencies": {},
+	"api": {"scriptPath":"scripts"},
+	"icon": "LevelSoundtrackIcon.png",
+	"banner": "LevelSoundtrackBanner.png",
+	"tags": [],
+	"name": "LevelSoundtrack_io_6537659",
+	"changelog": "",
+	"homepageURL": "https://mod.io/g/crypt/m/levelsoundtrack",
+	"modioID": "6537659",
+	"modioUserID": 68435927,
+	"pendingVersion": "1.0.1",
+	"visibility": 0
+}
